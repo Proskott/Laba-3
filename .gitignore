@@ -1,0 +1,5 @@
+Khodakivskiy/
+__pycache__/
+*.pyc
+files/*.txt
+!files/text.txt
